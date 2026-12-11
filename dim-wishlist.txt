@@ -1,0 +1,8 @@
+title:My-Destiny2-Wishlist
+description:Custom wishlist from R0bo5tudi0 for DIM
+
+// Service Revolver - Shoot to Loot (3700496672) + Explosive Payload (3038247973)
+dimwishlist:item=3796682229&perks=3700496672,3038247973
+
+// Psychopomp - Ambitious Assassin (2010801679) + Rolling Storm (3218042543)
+dimwishlist:item=1835232052&perks=2010801679,3218042543
